@@ -1,7 +1,7 @@
 %undefine _debugsource_packages
 
 Name: moarvm
-Version: 2026.07
+Version: 2026.11
 Release: 1
 Source0: https://moarvm.org/releases/MoarVM-%{version}.tar.gz
 Summary: Moar (Metamodel On A Runtime) Virtual Machine, used for NQP and Rakudo
@@ -23,7 +23,7 @@ Requires: %{name} = %{EVRD}
 Development files for the Moar VM
 
 %prep
-%autosetup -p1 -n MoarVM-2026.07
+%autosetup -p1 -n MoarVM-%{version}
 
 %conf
 perl Configure.pl --prefix %{_prefix} --libdir %{_libdir}
