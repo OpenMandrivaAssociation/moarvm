@@ -41,6 +41,7 @@ perl Configure.pl --prefix %{_prefix} --libdir %{_libdir}
 
 %files devel
 %{_includedir}/moar
+%{_includedir}/zmij
 %{_datadir}/pkgconfig/moar.pc
 %{_libdir}/libmoar.so-gdb.py
 # FIXME use system libs
